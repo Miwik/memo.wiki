@@ -7,11 +7,13 @@ https://github.com/syl20bnr/spacemacs
 
 # Config
 
-Projectile doc: http://projectile.readthedocs.io/en/latest/usage/
-
 # Shortcuts
 
 | Keybinding | Description |
 |---|---|
 | M-m b b | switch buffers / recent files |
 | C-c p f | display a list of all files in the project |
+
+# Links
+
+Projectile doc: http://projectile.readthedocs.io/en/latest/usage/
