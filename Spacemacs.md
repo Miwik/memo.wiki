@@ -7,6 +7,8 @@ https://github.com/syl20bnr/spacemacs
 
 # Config
 
+emacs
+
 # Shortcuts
 
 | Keys | Description |
