@@ -68,9 +68,9 @@ Keys | Description
 Keys | Description  
 ---|---  
 `C-SPC` | Mark one end of region  
-`C-w` | Cut (after you mark and move to the other end)   
+`C-w` | Cut (after you mark and move to the other end)  
 `M-w` | Copy (after you mark and move to the other end)  
-`C-y` | Yank (paste) most recently killed (cut or copied); will also use text currently selected in another application)  
+`C-y` | Yank (paste) most recently killed (cut or copied); will also use text currently selected in another application  
 `M-y` | Next most recenlty killed (do `C-y` first, repeat `M-y` to cycle thru all)  
 
 ### Files and Buffers  
