@@ -11,35 +11,84 @@ emacs
 
 # Shortcuts
 
-`C-c p C-h`  If you ever forget any of Projectile's keybindings  
-`M-m f e R`  Synchronize the ~/.spacemacs configuration file  
-`M-m SPC dotspacemacs/test-dotfile` Check if ~/.spacemacs file is correct  
-`M-m b b`  Switch buffers / recent files  
+Keys | Description  
+---|---  
+`C-c p C-h` | If you ever forget any of Projectile's keybindings  
+`M-m f e R` | Synchronize the ~/.spacemacs configuration file  
+`M-m SPC dotspacemacs/test-dotfile` | Check if ~/.spacemacs file is correct  
+`M-m b b` | Switch buffers / recent files  
 
-Cursor Motion  
+### Cursor motion 
 
-Moves  
+Keys | Description  
+---|---  
+`C-f` | Move character forward  
+`C-b` | Move character backward  
+`C-n` | Move next line  
+`C-p` | Move previous line  
+`M-f` | Move word forward  
+`M-b` | Move word backward  
+`M-e` | Move sentence forward  
+`M-a` | Move sentence backward  
+`M-}` | Move paragraph forward  
+`M-{` | Move paragraph backward  
+`C-e` | Move to end of line  
+`C-a` | Move to start of line  
+`M->` | Move to end of buffer  
+`M-<` | Move to start of buffer  
 
-| Keys | Description |  
-|---|---|  
-| `C-f` | Move character forward |  
-| `C-b` | Move character backward |  
-| `C-n` | Move next line |  
-| `C-p` | Move previous line |  
-| `M-f` | Move word forward |  
-| `M-b` | Move word backward |  
-| `M-e` | Move sentence forward |  
-| `M-a` | Move sentence backward |  
-| `M-}` | Move paragraph forward |  
-| `M-{` | Move paragraph backward |  
-| `C-e` | Move to end of line |  
-| `C-a` | Move to start of line |  
-| `M->` | Move to end of buffer | 
-| `M-<` | Move to start of buffer |
+### Delete  
 
-Delete  
+Keys | Description  
+---|---  
+`C-d` | Delete character forward  
+`DEL` | Delete character backward  
+`M-d` | Delete word forward  
+`M-DEL` | Delete word backward  
+`C-k` | Delete to end of line  
+`C-SPC C-a C-w` | Delete to start of line (mark - move to start of line - cut)  
+`M-k` | Delete paragraph forward  
+`C-x DEL` | Delete paragraph backward  
 
+### Scrolling and Windows  
 
+Keys | Description  
+---|---  
+`C-v` | Scroll down (toward end of buffer)  
+`M-v` | Scroll up (toward beginning of buffer)  
+`C-x 0` | Close window  
+`C-x 1` | One window on current buffer  
+`C-x 2` | Split window verticaly  
+`C-x 3` | Split window horizontaly  
+`C-x ^` | Grow window verticaly  
+`C-x o` | Switch window  
+
+### Cutting and Pasting
+
+Keys | Description  
+---|---  
+`C-SPC` | Mark one end of region  
+`C-w` | Cut (after you mark and move to the other end)   
+`M-w` | Copy (after you mark and move to the other end)  
+`C-y` | Yank (paste) most recently killed (cut or copied); will also use text currently selected in another application)  
+`M-y` | Next most recenlty killed (do `C-y` first, repeat `M-y` to cycle thru all)  
+
+### Files and Buffers  
+
+Keys | Description  
+---|---  
+`C-x C-f` | Find file (or create if not there); prompts for file name  
+`C-x C-s` | Save file  
+`C-x C-w` | Write file; prompts for new name  
+`C-x s` | Save modifiled buffers; asks about each  
+`C-x b` | Select buffer; prompts for buffer name  
+`C-x C-b` | List buffers; shows in other window  
+`C-x k` | Kill fuller; prompts for buffer name  
+
+### Searching / Replacing
+
+Keys | Description  
+---|---  
 
 
 
