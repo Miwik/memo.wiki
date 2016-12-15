@@ -11,12 +11,37 @@ emacs
 
 # Shortcuts
 
-| Keys | Description |
-|---|---|
-| `C-c p C-h` | If you ever forget any of Projectile's keybindings. |
-| `M-m f e R` | synchronize the ~/.spacemacs configuration file |
-| `M-m SPC dotspacemacs/test-dotfile` | check if ~/.spacemacs file is correct |
-| `M-m b b` | switch buffers / recent files |
+`C-c p C-h`  If you ever forget any of Projectile's keybindings  
+`M-m f e R`  Synchronize the ~/.spacemacs configuration file  
+`M-m SPC dotspacemacs/test-dotfile` Check if ~/.spacemacs file is correct  
+`M-m b b`  Switch buffers / recent files  
+
+Cursor Motion  
+
+Moves  
+
+| Keys | Description |  
+|---|---|  
+| `C-f` | Move character forward |  
+| `C-b` | Move character backward |  
+| `C-n` | Move next line |  
+| `C-p` | Move previous line |  
+| `M-f` | Move word forward |  
+| `M-b` | Move word backward |  
+| `M-e` | Move sentence forward |  
+| `M-a` | Move sentence backward |  
+| `M-}` | Move paragraph forward |  
+| `M-{` | Move paragraph backward |  
+| `C-e` | Move to end of line |  
+| `C-a` | Move to start of line |  
+| `M->` | Move to end of buffer | 
+| `M-<` | Move to start of buffer |
+
+Delete  
+
+
+
+
 
 | Projectile keys | Description |
 |---|---|
